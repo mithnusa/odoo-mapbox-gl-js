@@ -6,6 +6,7 @@
         web_icon="route_planner,static/description/icon.png"
         active="True"
         sequence="50"
+        groups="route_planner.group_route_planner_user"
     >
         <menuitem id="menu_route_planner" name="Route Planner" sequence="10">
             <menuitem
