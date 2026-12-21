@@ -62,6 +62,26 @@
             }
         }
 
+        // Group header: the collapse button takes the remaining width and
+        // truncates a long group name, keeping the marker/open actions visible
+        .o_map_sidebar_group_header {
+            min-width: 0;
+
+            > button[data-bs-toggle="collapse"] {
+                flex: 1 1 0;
+                min-width: 0;
+                overflow: hidden;
+            }
+
+            .o_map_sidebar_group {
+                width: 100%;
+
+                > .text-truncate {
+                    min-width: 0;
+                }
+            }
+        }
+
         .o_field_widget {
             display: block;
             white-space: nowrap;
